@@ -1,0 +1,24 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.shiftly.app
+productName: Shiftly
+files:
+  - filter:
+      - index.html
+      - main.js
+      - manifest.webmanifest
+      - sw.js
+      - icon.svg
+      - icon.ico
+      - icon-192.png
+      - icon-512.png
+win:
+  target: nsis
+  icon: icon.ico
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+electronVersion: 39.8.10
