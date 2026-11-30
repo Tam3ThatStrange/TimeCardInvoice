@@ -1,0 +1,12 @@
+# Ignore all Windows executable and installer files
+*.exe
+*.msi
+
+# Ignore debug symbols
+*.pdb
+
+# Ignore common build output
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
