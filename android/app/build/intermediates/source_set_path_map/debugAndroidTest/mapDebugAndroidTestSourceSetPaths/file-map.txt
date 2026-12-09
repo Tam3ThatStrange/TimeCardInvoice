@@ -1,0 +1,6 @@
+com.shiftly.app.test.app-core-1.6.1-0 C:\Users\pusse\.gradle\caches\8.14.8\transforms\1779b06f3ee7933e241bb44569bef363\transformed\core-1.6.1\res
+com.shiftly.app.test.app-tracing-1.2.0-1 C:\Users\pusse\.gradle\caches\8.14.8\transforms\cdd15c2cdecbc2c0bf972afdd0b5e95f\transformed\tracing-1.2.0\res
+com.shiftly.app.test.app-androidTest-2 I:\Git\TimeCardInvoice\android\app\build\generated\res\resValues\androidTest\debug
+com.shiftly.app.test.app-mergeDebugAndroidTestResources-3 I:\Git\TimeCardInvoice\android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.shiftly.app.test.app-mergeDebugAndroidTestResources-4 I:\Git\TimeCardInvoice\android\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.shiftly.app.test.app-debugAndroidTest-5 I:\Git\TimeCardInvoice\android\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

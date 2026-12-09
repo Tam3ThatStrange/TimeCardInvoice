@@ -1,0 +1,10 @@
+{
+	"appId": "com.shiftly.app",
+	"appName": "Shiftly",
+	"webDir": "www",
+	"bundledWebRuntime": false,
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#f6f7f5"
+	}
+}
